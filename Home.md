@@ -1,6 +1,7 @@
 Welcome to the WR_CUTE_CARRIER wiki!
 
-It is a carrier board for OHWR CUTE project
+It is a carrier board for OHWR CUTE module.
+It serves as a simple White Rabbit node. It can also perform dual role master-slave WR node (single port WR switch)
 It has the following features:
 - fits into low-cost Hammond enclosure
 - 4 TTL IOs with programmable direction and 50R drive capability (LEMO)
